@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>User Dashboard</h2>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+
+    <!-- Booking Form -->
+    <div class="card">
+        <h3>Book Resource</h3>
+
+        <input id="resource" placeholder="Enter Resource (Lab / Room)">
+        <input id="date" type="date">
+
+        <!-- ✅ Submit Button -->
+        <button onclick="submitBooking()">Submit Booking</button>
+    </div>
+
+    <!-- My Bookings -->
+    <div class="card">
+        <h3>My Bookings</h3>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Resource</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="myBookings"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="js/user.js"></script>
+</body>
+</html>
